@@ -1,0 +1,31 @@
+site_name: gitai
+site_description: Tiny AI-powered command line utilities for working with Git repositories
+docs_dir: mkdocs
+site_dir: docs
+use_directory_urls: true
+
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.instant
+    - content.code.copy
+
+nav:
+  - Home: index.md
+  - Installation: installation.md
+  - Configuration: configuration.md
+  - Commands:
+      - Setup: commands/setup.md
+      - Commit: commands/commit.md
+  - Development: development.md
+  - Reference: reference.md
+
+markdown_extensions:
+  - admonition
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
